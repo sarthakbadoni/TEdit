@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/TEdit/static/css/main.4b7cb3dd.css",
+    "main.js": "/TEdit/static/js/main.16f74012.js",
+    "static/js/453.428f877b.chunk.js": "/TEdit/static/js/453.428f877b.chunk.js",
+    "index.html": "/TEdit/index.html",
+    "main.4b7cb3dd.css.map": "/TEdit/static/css/main.4b7cb3dd.css.map",
+    "main.16f74012.js.map": "/TEdit/static/js/main.16f74012.js.map",
+    "453.428f877b.chunk.js.map": "/TEdit/static/js/453.428f877b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4b7cb3dd.css",
+    "static/js/main.16f74012.js"
+  ]
+}
